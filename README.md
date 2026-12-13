@@ -45,8 +45,17 @@ The demo shows the end-to-end learning flow: upload study material, configure mo
 ## Screenshots
 
 <p align="center">
-  <img src="assets/demo-03.png" alt="BluePanda module creation and upload workflow" width="49%"/>
-  <img src="assets/demo-05.png" alt="BluePanda lesson and AI tutor workspace" width="49%"/>
+  <img src="assets/screenshots/attached-01.png" alt="BluePanda learning modules and sign-in workflow" width="49%"/>
+  <img src="assets/screenshots/attached-02.png" alt="BluePanda learning workspace" width="49%"/>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/attached-03.png" alt="BluePanda product landing page" width="49%"/>
+  <img src="assets/screenshots/attached-04.png" alt="BluePanda financial modeling concept map" width="49%"/>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/attached-05.png" alt="BluePanda AI flashcard creation workflow" width="49%"/>
 </p>
 
 ## Technology
@@ -57,6 +66,7 @@ BluePanda combines a modern learning interface with document processing, generat
 
 - `logo.png` — BluePanda brand mark
 - `BluePanda Module Feature Demo (1).mp4` — complete product walkthrough
+- `assets/screenshots/` — the five original product screenshots supplied for this project
 - `assets/demo-01.png` — demo opening frame
 - `assets/demo-03.png` — document and module-creation view
 - `assets/demo-05.png` — lesson and AI-tutor workspace
