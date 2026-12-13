@@ -8,34 +8,62 @@
   Turn your study materials into a personalized learning experience.
 </p>
 
-BluePanda is an AI-powered personalized learning platform designed to make studying more interactive, structured, and accessible. It transforms books and PDF documents into organized learning modules, helping users understand complex concepts through detailed explanations, contextual AI assistance, and automatically generated flashcards.
+BluePanda is an AI-powered learning workspace that turns books, PDFs, presentations, and other study material into organized, interactive lessons. It helps students move from reading long documents to understanding the material through structured modules, contextual explanations, flashcards, mind maps, and an AI tutor.
 
-Instead of overwhelming learners with lengthy documents, BluePanda breaks learning material into manageable modules and allows users to ask questions, clarify doubts, and revisit important concepts as they progress.
+Instead of presenting a single long file, BluePanda breaks the material into manageable sections and gives learners several ways to study and revisit important concepts.
 
-## ✨ Key Features
+## Product Demo
 
-- 📚 **AI-Powered Learning Modules:** Transform books and PDFs into structured modules with detailed explanations.
-- 💬 **Interactive AI Assistant:** Ask questions about learning materials and receive context-aware answers.
-- 🧠 **AI-Generated Flashcards:** Reinforce understanding and revise important concepts efficiently.
-- 🖼️ **Visual Learning:** Support explanations with relevant images from the uploaded book to make concepts easier to understand.
-- 📈 **Personalized Learning Experience:** Organize learning into manageable sections and track progress.
-- 🔐 **Secure User Accounts:** Authentication and protected user data.
-- ⚡ **Real-Time AI Chat:** Receive streamed responses for a more responsive learning experience.
+Watch the full 109-second product walkthrough:
 
-## 🎯 Our Mission
+[![BluePanda demo preview](assets/demo-01.png)](./BluePanda%20Module%20Feature%20Demo%20(1).mp4)
 
-BluePanda aims to bridge the gap between accessing information and truly understanding it. By transforming complex study materials into structured, interactive learning experiences, it helps learners study more effectively and learn at their own pace.
+The demo shows the end-to-end learning flow: upload study material, configure module creation, generate lessons, study each section, ask the AI tutor questions, and use revision tools.
 
-## 🚀 Our Vision
+## What BluePanda Includes
 
-Make deep learning simpler, more personalized, and accessible to everyone.
+- **Document-to-module generation:** Upload a book or presentation and convert selected pages into structured learning modules.
+- **Step-by-step lessons:** Study a topic through concise sections, examples, worked answers, common mistakes, and key ideas.
+- **Interactive AI tutor:** Ask questions in context and receive explanations without leaving the learning workspace.
+- **AI-generated flashcards:** Reinforce definitions, formulas, and concepts with quick revision cards.
+- **Mind maps:** Explore relationships between concepts and understand how ideas connect.
+- **Revision progress:** Move through modules and track lesson and study progress.
+- **Custom study creation:** Choose the source material, page range, and learning format for a more personalized session.
+- **User workspace:** Keep learning chats, generated modules, flashcards, and study content organized.
 
-## 🛠️ Technology
+## Learning Workflow
 
-BluePanda combines modern web technologies, AI models, and retrieval-based approaches to deliver an interactive learning experience built around users' own study materials.
+| Step | Experience |
+| --- | --- |
+| 1. Add material | Upload a book, PDF, presentation, or notes |
+| 2. Configure learning | Select pages and choose the output style |
+| 3. Build modules | BluePanda organizes the material into lessons |
+| 4. Learn | Read explanations, examples, and worked questions |
+| 5. Ask questions | Use the AI tutor for context-aware help |
+| 6. Revise | Practice with flashcards and mind maps |
 
-## 💡 The Idea Behind BluePanda
+## Screenshots
 
-Learning should not mean spending hours navigating lengthy documents or searching for explanations across multiple platforms. BluePanda brings learning materials, AI-powered explanations, doubt clarification, and revision tools together in one place.
+<p align="center">
+  <img src="assets/demo-03.png" alt="BluePanda module creation and upload workflow" width="49%"/>
+  <img src="assets/demo-05.png" alt="BluePanda lesson and AI tutor workspace" width="49%"/>
+</p>
 
-**BluePanda — Turn your study materials into a personalized learning experience.** 
+## Technology
+
+BluePanda combines a modern learning interface with document processing, generative AI, retrieval-based assistance, and interactive study tools. The exact implementation should be documented here when the application source is added to this repository.
+
+## Repository Contents
+
+- `logo.png` — BluePanda brand mark
+- `BluePanda Module Feature Demo (1).mp4` — complete product walkthrough
+- `assets/demo-01.png` — demo opening frame
+- `assets/demo-03.png` — document and module-creation view
+- `assets/demo-05.png` — lesson and AI-tutor workspace
+- `README.md` — project overview and demo documentation
+
+## Vision
+
+BluePanda aims to make deep learning simpler, more personalized, and accessible. The goal is to help learners understand complex material at their own pace instead of navigating long documents or searching across disconnected tools.
+
+**BluePanda — Turn information into understanding.**
